@@ -1,0 +1,9 @@
+# 본 레포는 코드 발췌 + 회고 정리 목적이라 빌드는 안 함.
+# IDE/OS 잡파일만 제외.
+.idea/
+.vscode/
+.DS_Store
+*.iml
+target/
+build/
+out/
